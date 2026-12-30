@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Upazila | Smart Services, Smart Upazila</title>
+<style>
+:root{--navy:#06477f;--deep:#073b70;--blue:#0874c9;--green:#08a64b;--ink:#10233d;--muted:#617187;--line:#e5ebf1;--pale:#eef7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}.topbar{height:36px;background:#06477f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 3%;font-size:14px}.topbar .right{display:flex;gap:18px}.flag{margin-right:9px}.navbar{min-height:92px;padding:14px 3%;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 2px 9px #0a315014;position:sticky;top:0;background:#fff;z-index:20}.brand{display:flex;align-items:center;gap:13px;min-width:270px}.seal{width:65px;height:65px;border:3px solid #149b54;border-radius:50%;display:grid;place-items:center;color:#078a43;font-size:30px;background:#f3fff7}.brand-name{font-size:34px;font-weight:800;color:#06477f;letter-spacing:-1.2px}.brand-name span{color:#079744}.tagline{font-style:italic;font-size:15px;color:#1b2b43;margin-top:2px}.navlinks{display:flex;align-items:center;gap:8px}.navlinks a{padding:13px 15px;border-radius:10px;font-weight:600;white-space:nowrap}.navlinks a:hover,.navlinks a.active{background:#0874c9;color:white}.login{background:#06477f!important;color:white!important;border-radius:28px!important;padding:14px 22px!important}.menu-btn{display:none;border:0;background:#eef6ff;padding:10px 13px;border-radius:8px;font-size:22px}.hero{min-height:335px;display:grid;grid-template-columns: .95fr 1.05fr;background:linear-gradient(110deg,#06477f 0%,#07528e 54%,#0a754e 54%,#0a754e 100%);overflow:hidden}.hero-copy{padding:42px 6% 35px 8%;color:white;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}.hero h1{font-size:62px;line-height:1.02;margin:0 0 14px;letter-spacing:-2px}.hero h1 span{color:#39d22e}.hero h2{font-size:28px;line-height:1.25;margin:0 0 13px}.hero p{font-size:17px;line-height:1.55;max-width:550px;margin:0 0 20px;color:#e8f3ff}.primary-btn{display:inline-flex;align-items:center;gap:10px;background:#08ad4d;color:white;border:0;border-radius:30px;padding:14px 22px;font-weight:700;width:max-content;cursor:pointer}.hero-visual{min-height:335px;background:linear-gradient(90deg,#0873a3aa,#0000),linear-gradient(135deg,#0b5b82,#78a978);position:relative}.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07528e30,#00000008)}.hero-placeholder{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-shadow:0 2px 8px #000;font-size:18px;background:linear-gradient(135deg,#176c88,#8bbd83)}.section{padding:30px 3%}.section-title{text-align:center;color:#073e76;font-size:31px;margin:0 0 24px;display:flex;align-items:center;justify-content:center;gap:25px}.section-title:before,.section-title:after{content:"";height:1px;background:#9dbbd6;width:150px}.services-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.service-card{border:1px solid var(--line);border-radius:12px;min-height:118px;box-shadow:0 2px 7px #0b33500b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px 8px;transition:.2s;background:white;cursor:pointer}.service-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0b335018;border-color:#b9d9f4}.service-icon{font-size:33px;margin-bottom:7px}.service-card strong{font-size:16px}.service-card small{margin-top:8px;color:#073e76;font-size:14px}.service-card small span{color:#0874c9;font-weight:bold}.more-card{background:#e5f3ff;border:0}.info-band{display:grid;grid-template-columns:1.05fr 1.35fr 1fr;gap:20px;padding:20px 3% 30px;background:#f8fbfe;border-top:1px solid #edf1f5}.why h2,.track h2{color:#073e76;font-size:27px;margin:10px 0 17px}.why ul{list-style:none;margin:0;padding:0}.why li{margin:12px 0;font-size:17px}.check{color:#fff;background:#08aa50;border-radius:50%;padding:2px 5px;margin-right:8px}.promo{background:linear-gradient(100deg,#f1f9ff,#e5f4ff);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;border-left:1px solid #9dbbd6;border-right:1px solid #9dbbd6}.promo h2{font-size:32px;color:#073e76;line-height:1.2}.promo span{color:#078c45}.track{background:#dcf8e8;border-radius:13px;padding:20px}.track h2{font-size:22px;color:#10233d}.track-form{display:flex;background:#fff;border-radius:10px;overflow:hidden}.track-form input{border:0;padding:14px;min-width:0;flex:1;outline:none}.track-form button{border:0;background:#079b48;color:white;padding:0 20px;font-weight:700;cursor:pointer}.hint{font-size:13px;color:#405d50;margin-top:13px}.result{display:none;margin-top:12px;background:#fff;padding:12px;border-radius:8px;font-size:14px}.content-section{padding:45px 4%}.content-section h2{text-align:center;color:#073e76;font-size:30px;margin:0 0 10px}.section-sub{text-align:center;color:var(--muted);margin:0 auto 25px;max-width:650px;line-height:1.5}.notice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.notice{border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:0 2px 8px #00000008}.notice .date{color:#078c45;font-size:13px;font-weight:bold}.notice h3{margin:9px 0;color:#123c69}.notice p{color:var(--muted);font-size:14px;line-height:1.5}.notice a{color:#0874c9;font-weight:bold;font-size:14px}.complaint-wrap{background:#f2f8fd}.complaint-box{max-width:850px;margin:auto;background:white;border:1px solid var(--line);border-radius:15px;padding:25px;box-shadow:0 5px 20px #0b33500b}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-weight:600;font-size:14px}.field input,.field select,.field textarea{border:1px solid #d8e1ea;border-radius:8px;padding:12px;outline-color:#0874c9}.field textarea{min-height:105px;resize:vertical}.submit{border:0;background:#079b48;color:white;border-radius:25px;padding:13px 24px;font-weight:bold;cursor:pointer;margin-top:15px}.submit:disabled{opacity:0.65;cursor:not-allowed}.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.about-card{background:#f7fbff;border:1px solid var(--line);border-radius:12px;padding:22px;text-align:center}.about-card b{display:block;color:#073e76;font-size:18px;margin:8px}.about-card p{color:var(--muted);line-height:1.5;font-size:14px}.footer{background:#073b70;color:white;padding:32px 4% 18px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footer h3{margin-top:0}.footer p,.footer a{color:#d9e9f8;font-size:14px;line-height:1.7}.footer-links{display:flex;flex-direction:column;gap:7px}.copyright{border-top:1px solid #ffffff30;margin-top:23px;padding-top:15px;text-align:center;color:#d9e9f8;font-size:13px}.modal{display:none;position:fixed;inset:0;background:#061b30a8;z-index:50;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-card{background:white;border-radius:14px;padding:25px;max-width:520px;width:100%;position:relative}.close{position:absolute;right:15px;top:12px;border:0;background:#eef3f8;border-radius:50%;width:32px;height:32px;cursor:pointer}.modal-card h2{color:#073e76;margin-top:0}.modal-card p{color:var(--muted);line-height:1.5}.toast{display:none;margin-top:12px;padding:12px;background:#e3f8eb;color:#126438;border-radius:8px;font-size:14px}.toast.error{background:#fde8e8;color:#9b1c1c}
+@media(max-width:1100px){.brand-name{font-size:28px}.navlinks a{padding:11px 9px;font-size:14px}.services-grid{grid-template-columns:repeat(3,1fr)}.hero h1{font-size:52px}}
+@media(max-width:760px){.topbar{font-size:11px;padding:0 12px}.topbar .right{gap:8px}.navbar{padding:12px 4%;min-height:76px}.seal{width:48px;height:48px;font-size:23px}.brand{min-width:0}.brand-name{font-size:23px}.tagline{font-size:11px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:12px 4%;box-shadow:0 8px 12px #0001;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{text-align:center}.hero{grid-template-columns:1fr}.hero-copy{padding:38px 7%}.hero h1{font-size:48px}.hero h2{font-size:23px}.hero-visual{min-height:190px}.section{padding:25px 4%}.section-title{font-size:25px;gap:10px}.section-title:before,.section-title:after{width:35px}.services-grid{grid-template-columns:repeat(2,1fr);gap:9px}.service-card{min-height:115px}.info-band{grid-template-columns:1fr;padding:22px 4%}.promo{border:0;border-top:1px solid #c4d9e9;border-bottom:1px solid #c4d9e9}.notice-grid,.about-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.content-section{padding:35px 4%}.footer-grid{grid-template-columns:1fr}.track h2{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div><span class="flag">🇧🇩</span><b>Government of Bangladesh</b></div><div class="right"><span>Help</span><span>FAQ</span><span>Contact Us</span><span>বাংলা | English</span></div></div>
+<header class="navbar">
+  <a class="brand" href="#home"><div class="seal">🇧🇩</div><div><div class="brand-name">Digital <span>Upazila</span></div><div class="tagline">Smart Services, Smart Upazila</div></div></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav class="navlinks" id="navlinks"><a class="active" href="#home">⌂ Home</a><a href="#services">▦ Services</a><a href="#about">ⓘ About Us</a><a href="#notices">◈ News & Notice</a><a href="#contact">☎ Contact</a><a class="login" href="#login" id="loginBtn">♟ Login / Register</a></nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-copy"><h1>Digital <span>Upazila</span></h1><h2>Your One-Stop Digital Service Portal<br>for Upazila Services</h2><p>Get your citizen services easily, quickly and transparently from anywhere in Bangladesh.</p><a class="primary-btn" href="#services">➜ &nbsp; Explore Services</a></div><div class="hero-visual"><div class="hero-placeholder">Upazila Parishad • Bangladesh</div></div></section>
+<section class="section" id="services"><h2 class="section-title">Our Services</h2><div class="services-grid" id="serviceGrid">
+<div class="service-card" data-service="Citizen Certificate"><div class="service-icon" style="color:#0874c9">▤</div><strong>Citizen Certificate</strong><small>Apply Online <span>➜</span></small></div>
+<div class="service-card" data-service="Character Certificate"><div class="service-icon" style="color:#08a64b">♟</div><strong>Character Certificate</strong><small>Apply Online <span>➜</span></small></div>
+<div class="service-card" data-service="Trade License"><div class="service-icon" style="color:#f28a16">▤</div><strong>Trade License</strong><small>Apply Online <span>➜</span></small></div>
+<div class="service-card" data-service="Birth / Death Registration"><div class="service-icon" style="color:#9b42c4">♧</div><strong>Birth / Death Certificate</strong><small>Apply Online <span>➜</span></small></div>
+<div class="service-card" data-service="Inheritance Certificate"><div class="service-icon" style="color:#08a64b">⌂</div><strong>Inheritance Certificate</strong><small>Apply Online <span>➜</span></small></div>
+<div class="service-card" data-service="Security Clearance"><div class="service-icon" style="color:#0874c9">⬟</div><strong>Security Clearance</strong><small>Apply Online <span>➜</span></small></div>
+<div class="service-card" data-service="Agricultural Services"><div class="service-icon" style="color:#08a64b">♣</div><strong>Agricultural Services</strong><small>Explore Services <span>➜</span></small></div>
+<div class="service-card" data-service="Social Security Allowance"><div class="service-icon" style="color:#f28a16">♡</div><strong>Social Security Allowance</strong><small>View Information <span>➜</span></small></div>
+<div class="service-card" data-service="Citizen Complaint"><div class="service-icon" style="color:#f28a16">☏</div><strong>Complaint</strong><small>Submit Online <span>➜</span></small></div>
+<div class="service-card" data-service="Notice & Circular"><div class="service-icon" style="color:#6751c9">♟</div><strong>Notice & Circular</strong><small>View Details <span>➜</span></small></div>
+<div class="service-card" data-service="Service Tracking"><div class="service-icon" style="color:#08a64b">⌖</div><strong>Service Tracking</strong><small>Track Application <span>➜</span></small></div>
+<div class="service-card more-card" data-service="All Services"><div class="service-icon">＋</div><strong>And many more services...</strong><small>View All Services <span>➜</span></small></div>
+</div></section>
+<section class="info-band"><div class="why"><h2>Why Digital Upazila?</h2><ul><li><span class="check">✓</span>Easy Access to Government Services</li><li><span class="check">✓</span>Transparent & Accountable System</li><li><span class="check">✓</span>Time Saving & Hassle-Free</li><li><span class="check">✓</span>Accessible Online Services</li></ul></div><div class="promo"><div><div style="font-size:50px">📱</div><h2>A Smarter<br><span>Upazila</span><br>for a <span>Digital</span><br>Bangladesh</h2></div></div><div class="track" id="tracking"><h2>⌕ &nbsp; Track Your Applications</h2><form class="track-form" id="trackForm"><input id="trackingId" name="tracking_id_lookup" aria-label="Enter your tracking ID" placeholder="Enter Tracking Number..." required><button type="submit">Track</button></form><div class="hint">ⓘ &nbsp; You can check your application status using your tracking number.</div><div class="result" id="trackResult"></div></div></section>
+<section class="content-section" id="notices"><h2>Latest News & Notices</h2><p class="section-sub">Stay updated with local announcements, public notices and important service information.</p><div class="notice-grid"><article class="notice"><div class="date">PUBLIC NOTICE</div><h3>Important Service Information</h3><p>Important updates about citizen services will be published here by the administration.</p><a href="#contact">View details →</a></article><article class="notice"><div class="date">ANNOUNCEMENT</div><h3>Application Guidelines</h3><p>Check the required documents and application steps before submitting your online request.</p><a href="#services">Explore services →</a></article><article class="notice"><div class="date">COMMUNITY UPDATE</div><h3>Local Development Updates</h3><p>Read updates and announcements relevant to citizens in your Upazila.</p><a href="#about">Learn more →</a></article></div></section>
+
+<!-- Citizen Grievance & Complaint Form (Connected to Web3Forms) -->
+<section class="content-section complaint-wrap" id="complaint"><h2>Citizen Grievance & Complaint</h2><p class="section-sub">Submit a concern or service-related complaint through the online portal.</p><div class="complaint-box">
+<form id="complaintForm" action="https://api.web3forms.com/submit" method="POST" class="form-grid">
+  <input type="hidden" name="access_key" value="61de3f18-5bf5-4fc7-8035-f39631f1fa95">
+  <input type="hidden" name="subject" value="New Citizen Complaint - Digital Upazila">
+  <input type="hidden" name="from_name" value="Digital Upazila Complaint Portal">
+  <input type="checkbox" name="botcheck" style="display:none">
+  <div class="field"><label>Full Name *</label><input name="name" required placeholder="Enter your full name"></div>
+  <div class="field"><label>Mobile Number *</label><input name="mobile_number" required type="tel" placeholder="01XXXXXXXXX"></div>
+  <div class="field"><label>Email Address</label><input name="email" type="email" placeholder="name@example.com"></div>
+  <div class="field"><label>Complaint Category *</label><select name="complaint_category" required><option value="">Select category</option><option value="Service Delay">Service Delay</option><option value="Service Quality">Service Quality</option><option value="Other">Other</option></select></div>
+  <div class="field full"><label>Complaint Description *</label><textarea name="message" required placeholder="Describe your complaint..."></textarea></div>
+  <div class="field full"><button class="submit" type="submit">Submit Complaint</button><div class="toast" id="complaintToast"></div></div>
+</form>
+</div></section>
+
+<section class="content-section" id="about"><h2>About Digital Upazila</h2><p class="section-sub">A proposed one-stop digital service platform designed to make local public services easier to access.</p><div class="about-grid"><div class="about-card"><div style="font-size:30px">🎯</div><b>Our Mission</b><p>To make local government services easier, faster and more accessible through digital technology.</p></div><div class="about-card"><div style="font-size:30px">🌱</div><b>Our Vision</b><p>To support a transparent, citizen-friendly and digitally connected Bangladesh.</p></div><div class="about-card"><div style="font-size:30px">🤝</div><b>Our Commitment</b><p>To provide clear information, application visibility and convenient access to local services.</p></div></div></section>
+
+<!-- Contact Us Form (Connected to Web3Forms) -->
+<section class="content-section" id="contact"><h2>Contact Us</h2><p class="section-sub">Have a question about the portal? Send us a message.</p><div class="complaint-box">
+<form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="form-grid">
+  <input type="hidden" name="access_key" value="61de3f18-5bf5-4fc7-8035-f39631f1fa95">
+  <input type="hidden" name="subject" value="New Contact Message - Digital Upazila">
+  <input type="hidden" name="from_name" value="Digital Upazila Contact Form">
+  <input type="checkbox" name="botcheck" style="display:none">
+  <div class="field"><label>Your Name</label><input type="text" name="name" required placeholder="Full name"></div>
+  <div class="field"><label>Email Address</label><input type="email" name="email" required placeholder="Email address"></div>
+  <div class="field full"><label>Message</label><textarea name="message" required placeholder="Write your message..."></textarea></div>
+  <div class="field full"><button class="submit" type="submit">Send Message</button><div class="toast" id="contactToast"></div></div>
+</form>
+</div></section>
+</main>
+
+<footer class="footer"><div class="footer-grid"><div><h3>Digital Upazila</h3><p>Smart Services, Smart Upazila.<br>A proposed digital platform for easier access to local government services in Bangladesh.</p></div><div><h3>Quick Links</h3><div class="footer-links"><a href="#services">Our Services</a><a href="#tracking">Application Tracking</a><a href="#notices">News & Notices</a><a href="#complaint">Submit a Complaint</a></div></div><div><h3>Project Information</h3><p>CSE 3292 Startup Project<br>Team: Sozon Chandra Gop & Rafiqul Islam</p></div></div><div class="copyright">© 2026 Digital Upazila Prototype. Academic project demonstration.</div></footer>
+
+<!-- Service Application Modal (Connected to Web3Forms) -->
+<div class="modal" id="serviceModal"><div class="modal-card"><button class="close" id="closeModal">×</button><h2 id="modalTitle">Service Application</h2><p>Complete the form below to submit your application. A unique tracking ID will be generated and included in the confirmation message.</p>
+<form id="serviceApplyForm" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="61de3f18-5bf5-4fc7-8035-f39631f1fa95">
+  <input type="hidden" name="subject" value="New Service Application - Digital Upazila">
+  <input type="hidden" name="from_name" value="Digital Upazila Service Portal">
+  <input type="hidden" name="applied_service" id="appliedServiceInput" value="">
+  <input type="hidden" name="tracking_id" id="applicationTrackingId" value="">
+  <input type="checkbox" name="botcheck" style="display:none">
+  <div class="form-grid">
+    <div class="field"><label for="applicantName">Applicant Name *</label><input id="applicantName" name="name" autocomplete="name" required placeholder="Enter your full name"></div>
+    <div class="field"><label for="applicantEmail">Gmail / Email Address *</label><input id="applicantEmail" name="email" type="email" autocomplete="email" required placeholder="name@gmail.com"></div>
+    <div class="field"><label for="applicantPhone">Mobile Number *</label><input id="applicantPhone" name="mobile_number" type="tel" autocomplete="tel" required pattern="[0-9+()\-\s]{7,20}" placeholder="01XXXXXXXXX"></div>
+    <div class="field"><label for="applicantLocation">Location / Upazila *</label><input id="applicantLocation" name="location" required placeholder="Village, Union, Upazila"></div>
+    <div class="field full"><label for="applicantAddress">Full Address *</label><textarea id="applicantAddress" name="address" required placeholder="House / Road, Village, Union, Upazila, District"></textarea></div>
+    <div class="field full"><label for="serviceDescription">Service Description * (Maximum 90 characters)</label><textarea id="serviceDescription" name="service_description" required maxlength="90" rows="3" placeholder="Briefly explain what you need..."></textarea><small id="descriptionCount" style="color:#617187">0/90 characters</small></div>
+    <div class="field full"><button class="submit" type="submit" id="demoApply">Submit Application</button><div class="toast" id="applyToast" role="status" aria-live="polite"></div></div>
+  </div>
+</form>
+</div></div>
+
+<script>
+const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+const modal=document.getElementById('serviceModal');
+document.querySelectorAll('.service-card').forEach(card=>card.addEventListener('click',()=>{
+  const serviceName = card.dataset.service;
+  document.getElementById('modalTitle').textContent = serviceName + ' Application';
+  document.getElementById('appliedServiceInput').value = serviceName;
+  modal.classList.add('show');
+  document.getElementById('applyToast').style.display='none';
+}));
+
+document.getElementById('closeModal').addEventListener('click',()=>modal.classList.remove('show'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+
+function getSavedApplications(){
+  try{return JSON.parse(localStorage.getItem('digitalUpazilaApplications')||'{}')}catch{return {}}
+}
+
+document.getElementById('trackForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const id=document.getElementById('trackingId').value.trim().toUpperCase();
+  const r=document.getElementById('trackResult');
+  const record=getSavedApplications()[id];
+  r.style.display='block';
+  r.textContent='';
+  if(record){
+    const heading=document.createElement('b'); heading.textContent='Application found on this device';
+    const details=document.createElement('div'); details.style.marginTop='8px';
+    details.textContent=`Tracking ID: ${id} | Service: ${record.service} | Submitted: ${record.submittedAt} | Status: Submitted`;
+    const note=document.createElement('small'); note.style.display='block'; note.style.marginTop='8px';
+    note.textContent='This prototype stores tracking records in this browser only. For cross-device tracking and live admin status updates, connect a secure database and admin panel.';
+    r.append(heading,details,note);
+  }else{
+    const msg=document.createElement('div'); msg.textContent='No local record was found for this Tracking ID.';
+    const note=document.createElement('small'); note.style.display='block'; note.style.marginTop='8px';
+    note.textContent='The submitted application details and Tracking ID are also sent to the configured Web3Forms email inbox and appear in its Submissions dashboard. Website-wide tracking requires a database connection.';
+    r.append(msg,note);
+  }
+});
+
+const descriptionInput=document.getElementById('serviceDescription');
+const descriptionCount=document.getElementById('descriptionCount');
+descriptionInput.addEventListener('input',()=>{descriptionCount.textContent=`${descriptionInput.value.length}/90 characters`;});
+
+// Universal Web3Forms AJAX Handler
+async function handleWeb3FormSubmit(formId, toastId, successMessage, onSuccess) {
+  const form = document.getElementById(formId);
+  const toast = document.getElementById(toastId);
+  
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalBtnText = submitBtn.textContent;
+    
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+    toast.style.display = 'none';
+    toast.classList.remove('error');
+
+    if(formId==='serviceApplyForm'){
+      const trackingId='DU-'+new Date().getFullYear()+'-'+Date.now().toString().slice(-8)+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+      document.getElementById('applicationTrackingId').value=trackingId;
+    }
+    const formData = new FormData(form);
+    const object = Object.fromEntries(formData);
+    const json = JSON.stringify(object);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: json
+      });
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        if(typeof onSuccess==='function') onSuccess(object);
+        toast.textContent = successMessage;
+        toast.style.display = 'block';
+        form.reset();
+        if(formId==='serviceApplyForm') descriptionCount.textContent='0/90 characters';
+      } else {
+        toast.textContent = result.message || 'Something went wrong. Please try again.';
+        toast.classList.add('error');
+        toast.style.display = 'block';
+      }
+    } catch (error) {
+      toast.textContent = 'Network error! Please check your internet connection and try again.';
+      toast.classList.add('error');
+      toast.style.display = 'block';
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalBtnText;
+    }
+  });
+}
+
+// Initialize Web3Forms for all three forms
+handleWeb3FormSubmit(
+  'complaintForm', 
+  'complaintToast', 
+  '✓ Your complaint has been submitted successfully! We will review it shortly.'
+);
+
+handleWeb3FormSubmit(
+  'contactForm', 
+  'contactToast', 
+  '✓ Thank you! Your message has been sent successfully.'
+);
+
+handleWeb3FormSubmit(
+  'serviceApplyForm',
+  'applyToast',
+  '✓ Application submitted successfully! Your Tracking ID is shown below. Keep it safe.',
+  (submitted)=>{
+    const trackingId=submitted.tracking_id;
+    const records=getSavedApplications();
+    records[trackingId]={service:submitted.applied_service,submittedAt:new Date().toLocaleString()};
+    localStorage.setItem('digitalUpazilaApplications',JSON.stringify(records));
+    const toast=document.getElementById('applyToast');
+    const idLine=document.createElement('div');
+    idLine.style.cssText='font-size:18px;font-weight:700;margin-top:8px;word-break:break-word';
+    idLine.textContent='Tracking ID: '+trackingId;
+    toast.appendChild(idLine);
+  }
+);
+</script>
+</body>
+</html>
